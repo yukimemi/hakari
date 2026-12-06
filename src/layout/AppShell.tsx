@@ -21,7 +21,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
 
   return (
     <div className="mx-auto flex min-h-full max-w-lg flex-col">
-      <header className="sticky top-0 z-10 flex items-center justify-between border-b border-rule/60 bg-bg/85 px-4 py-3 backdrop-blur">
+      <header className="sticky top-0 z-10 flex items-center justify-between border-b border-rule/60 bg-bg/85 px-4 py-3 backdrop-blur-sm">
         <div className="flex items-baseline gap-2">
           <BeamMark />
           <span className="reading text-lg font-bold tracking-tight">hakari</span>
@@ -38,7 +38,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
 
       <main className="flex-1 space-y-4 px-4 pb-28 pt-4">{children}</main>
 
-      <nav className="fixed inset-x-0 bottom-0 z-10 border-t border-rule/60 bg-panel/95 backdrop-blur">
+      <nav className="fixed inset-x-0 bottom-0 z-10 border-t border-rule/60 bg-panel/95 backdrop-blur-sm">
         <div className="mx-auto flex max-w-lg">
           {TABS.map(({ to, label, icon: Icon }) => (
             <NavLink

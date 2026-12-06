@@ -93,7 +93,7 @@ export default function Scanning({
         <div className="scan-sweep-y absolute inset-x-0 h-1/3" />
       </div>
 
-      <div className="relative bg-gradient-to-t from-panel/95 to-transparent px-3 pb-3 pt-8">
+      <div className="relative bg-linear-to-t/srgb from-panel/95 to-transparent px-3 pb-3 pt-8">
         {caption}
       </div>
     </div>

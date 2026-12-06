@@ -339,7 +339,7 @@ export default function AvatarStage({
         <button
           type="button"
           onClick={() => resetViewRef.current?.()}
-          className="absolute right-2 top-2 rounded-lg border border-rule/70 bg-panel/80 px-2 py-1 text-[10px] text-muted backdrop-blur transition-opacity hover:text-ink"
+          className="absolute right-2 top-2 rounded-lg border border-rule/70 bg-panel/80 px-2 py-1 text-[10px] text-muted backdrop-blur-sm transition-opacity hover:text-ink"
         >
           {moved ? "正面に戻す" : "ドラッグで回す"}
         </button>
