@@ -1,5 +1,5 @@
 preset = "github.com/yukimemi/pj-presets:web-react-firebase"
-applied_at = "2026-12-05T03:25:42.600252995Z"
+applied_at = "2026-12-06T03:25:56.40427686Z"
 
 [[templates]]
 source = "github.com/yukimemi/pj-base"
@@ -8,7 +8,7 @@ version = "0.18.0"
 
 [[templates]]
 source = "github.com/yukimemi/pj-pnpm"
-rev = "b271858006905dd1124b3edcbc6db1d0cdf7af12"
+rev = "ea441194f5af20266c9b07664d40b8517fb05138"
 version = "0.3.0"
 
 [[templates]]
@@ -43,7 +43,7 @@ content_hash = "6d380d1ecc2f882c2011429d548a6f3c774b74f0c757d884453e4667172acc2a
 content_hash = "2bd39e668895cdcbfebf44acea6fed6cb332ec43e1d14a19bdb81ce9211dc5b3"
 
 [files.".github/workflows/ci.yml"]
-content_hash = "2612ea0a753daacb6b4a96783f253bfb7a2205eab39608344df6acf3afff619c"
+content_hash = "472923023d62bfb3b572b31ff9155c8b3dd72af20750d8bb222c8265a63df157"
 
 [files.".github/workflows/claude-review.yml"]
 content_hash = "37e1243a976daf5d69ea2ba9cef66e9a07c3be29073ce4f47b463d826f8cdae7"
