@@ -2,6 +2,8 @@ import js from "@eslint/js";
 import globals from "globals";
 import reactHooks from "eslint-plugin-react-hooks";
 import reactRefresh from "eslint-plugin-react-refresh";
+// Keep the TypeScript 6 API alias for this plugin while tsc uses TypeScript 7.
+// Remove the alias once https://github.com/typescript-eslint/typescript-eslint/issues/10940 is resolved.
 import tseslint from "typescript-eslint";
 import { defineConfig, globalIgnores } from "eslint/config";
 
