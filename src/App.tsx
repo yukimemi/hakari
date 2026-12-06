@@ -153,10 +153,10 @@ function CenteredNote({
 function ConfigMissing() {
   return (
     <CenteredNote title="Firebase の設定が必要です">
-      <code className="rounded bg-sunk px-1.5 py-0.5">.env</code> に{" "}
-      <code className="rounded bg-sunk px-1.5 py-0.5">VITE_FIREBASE_*</code> を
+      <code className="rounded-sm bg-sunk px-1.5 py-0.5">.env</code> に{" "}
+      <code className="rounded-sm bg-sunk px-1.5 py-0.5">VITE_FIREBASE_*</code> を
       設定してから再読み込みしてください。値は{" "}
-      <code className="rounded bg-sunk px-1.5 py-0.5">.env.example</code>{" "}
+      <code className="rounded-sm bg-sunk px-1.5 py-0.5">.env.example</code>{" "}
       に一覧があります。
     </CenteredNote>
   );

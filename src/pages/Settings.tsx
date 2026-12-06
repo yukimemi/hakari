@@ -350,7 +350,7 @@ export default function SettingsPage() {
         <p className="mt-3 text-xs leading-relaxed text-muted">
           キーはサーバの環境変数にのみ置かれ、ブラウザには渡りません。
           Vercel のプロジェクト設定で{" "}
-          <code className="rounded bg-sunk px-1">ANTHROPIC_API_KEY</code> などを
+          <code className="rounded-sm bg-sunk px-1">ANTHROPIC_API_KEY</code> などを
           設定してください。
         </p>
       </Panel>

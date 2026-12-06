@@ -242,24 +242,24 @@ export default function PhotoFilm({
           )}
         </div>
 
-        <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start justify-between gap-2 bg-gradient-to-b from-black/55 to-transparent p-3">
-          <span className="reading text-sm font-semibold text-white drop-shadow">
+        <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start justify-between gap-2 bg-linear-to-b/srgb from-black/55 to-transparent p-3">
+          <span className="reading text-sm font-semibold text-white drop-shadow-sm">
             {current?.date}
           </span>
           {current?.weightKg && (
-            <span className="reading text-sm font-semibold text-white drop-shadow">
+            <span className="reading text-sm font-semibold text-white drop-shadow-sm">
               {formatKg(current.weightKg)}kg
             </span>
           )}
         </div>
 
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-between gap-2 bg-gradient-to-t from-black/55 to-transparent p-3">
-          <span className="reading text-xs text-white/85 drop-shadow">
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-between gap-2 bg-linear-to-t/srgb from-black/55 to-transparent p-3">
+          <span className="reading text-xs text-white/85 drop-shadow-sm">
             {index + 1} / {photos.length}
             {elapsed > 0 && ` ・ ${elapsed}日目`}
           </span>
           {lost !== null && Math.abs(lost) >= 0.1 && (
-            <span className="reading text-xs font-semibold text-white drop-shadow">
+            <span className="reading text-xs font-semibold text-white drop-shadow-sm">
               {lost > 0 ? "−" : "+"}
               {formatKg(Math.abs(lost))}kg
             </span>

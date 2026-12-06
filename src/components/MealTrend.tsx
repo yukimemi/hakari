@@ -249,14 +249,14 @@ export function MealTrendView({
           <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted">
             <span className="flex items-center gap-1.5">
               <span
-                className="inline-block h-0.5 w-4 rounded"
+                className="inline-block h-0.5 w-4 rounded-sm"
                 style={{ background: "var(--chart-trend)" }}
               />
               7日平均
             </span>
             <span className="flex items-center gap-1.5">
               <span
-                className="inline-block h-2 w-2 rounded-sm"
+                className="inline-block h-2 w-2 rounded-xs"
                 style={{ background: "var(--chart-raw)" }}
               />
               その日の摂取
@@ -264,7 +264,7 @@ export function MealTrendView({
             {targetIntakeKcal !== undefined && (
               <span className="flex items-center gap-1.5">
                 <span
-                  className="inline-block h-0.5 w-4 rounded"
+                  className="inline-block h-0.5 w-4 rounded-sm"
                   style={{
                     backgroundImage:
                       "repeating-linear-gradient(to right, var(--chart-goal) 0 5px, transparent 5px 9px)",
@@ -331,7 +331,7 @@ export function MealTrendView({
                 {MACROS.map((macro) => (
                   <span key={macro.key} className="flex items-center gap-1.5">
                     <span
-                      className="inline-block h-2 w-2 rounded-sm"
+                      className="inline-block h-2 w-2 rounded-xs"
                       style={{ background: macro.colour }}
                     />
                     {macro.label}{" "}

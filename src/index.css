@@ -1,6 +1,46 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss" source(none);
+@source "../index.html";
+@source "./";
+
+/* Keep the instrument palette tied to the light/dark CSS variables. */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-sunk: var(--panel-sunk);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-rule: var(--rule);
+  --color-rule-strong: var(--rule-strong);
+  --color-needle: var(--needle);
+  --color-goal: var(--goal);
+  --color-warn: var(--warn);
+  --font-reading: "Archivo", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Noto Sans JP", system-ui, sans-serif;
+  --shadow-panel: var(--shadow);
+  --drop-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.1), 0 1px 1px rgb(0 0 0 / 0.06);
+  --radius-panel: 14px;
+}
+
+@layer base {
+  /* Preserve the previous control and border defaults after the v4 reset. */
+  *,
+  ::before,
+  ::after,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: #e5e7eb;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: #9ca3af;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
 
 /* hakari — the instrument.
  *

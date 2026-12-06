@@ -600,7 +600,7 @@ export default function Groove({
   );
   const progressEl = program && (
     <div>
-      <div className="h-1.5 w-full overflow-hidden rounded bg-sunk">
+      <div className="h-1.5 w-full overflow-hidden rounded-sm bg-sunk">
         <div
           className="h-full bg-ink/70"
           style={{ width: `${Math.min(100, (now / program.durationSec) * 100)}%` }}
@@ -673,7 +673,7 @@ export default function Groove({
               type="button"
               onClick={() => setExpanded((on) => !on)}
               aria-pressed={expanded}
-              className="absolute left-2 top-11 z-10 rounded-lg border border-rule/70 bg-panel/80 px-2 py-1 text-xs text-muted backdrop-blur transition-opacity hover:text-ink"
+              className="absolute left-2 top-11 z-10 rounded-lg border border-rule/70 bg-panel/80 px-2 py-1 text-xs text-muted backdrop-blur-sm transition-opacity hover:text-ink"
             >
               {expanded ? "縮小" : "拡大"}
             </button>
