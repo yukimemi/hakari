@@ -41,7 +41,7 @@
     "@typescript/native": "npm:typescript@^7.0.2",
     "@tailwindcss/postcss": "^4.3.5",
     "@vitejs/plugin-react": "^6.3.1",
-    "eslint": "^10.14.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
     "firebase-tools": "^15.38.1",
