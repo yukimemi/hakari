@@ -30,7 +30,7 @@ importers:
         specifier: ^12.19.0
         version: 12.19.0
       jose:
-        specifier: ^6.2.19
+        specifier: ^6.3.0
         version: 6.3.0
       openai:
         specifier: ^7.50.0
