@@ -20,7 +20,7 @@
     "@pixiv/three-vrm": "^3.6.1",
     "@pixiv/three-vrm-animation": "^3.6.1",
     "date-fns": "^4.4.0",
-    "firebase": "^12.19.0",
+    "firebase": "^13.4.0",
     "jose": "^6.3.0",
     "openai": "^7.71.0",
     "react": "^19.3.1",
