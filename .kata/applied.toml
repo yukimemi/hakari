@@ -1,5 +1,5 @@
 preset = "github.com/yukimemi/pj-presets:web-react-firebase"
-applied_at = "2026-12-06T03:25:56.40427686Z"
+applied_at = "2026-12-12T03:29:19.303869527Z"
 
 [[templates]]
 source = "github.com/yukimemi/pj-base"
