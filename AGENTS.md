@@ -334,7 +334,8 @@ this file.
 - **TypeScript** project-references via the `pj-pnpm` root
   `tsconfig.json` → `tsconfig.app.json` (browser) +
   `tsconfig.node.json` (vite config / scripts).
-- **Tailwind v3** + PostCSS + autoprefixer.
+- **Tailwind v4** via `@tailwindcss/postcss` (no autoprefixer:
+  v4 handles vendor prefixes itself).
 - **ESLint flat config** with `@eslint/js` recommended,
   `typescript-eslint` recommended, `eslint-plugin-react-hooks`,
   `eslint-plugin-react-refresh` (vite preset).
@@ -373,6 +374,9 @@ treat it as a checklist item when touching `vite.config.ts`.
 - The shared baseline only sets `content` so Tailwind picks up
   `index.html` and `src/**/*.{ts,tsx}`. Add fonts / colours /
   shadows to the project's own copy.
+- `src/index.css` loads it with `@config "../tailwind.config.js";`
+  after `@import "tailwindcss";`. A project may move its theme into
+  a CSS `@theme` block instead and drop the `@config` line.
 
 ### `src/` skeleton
 
@@ -391,7 +395,7 @@ The framework layer doesn't ship a populated `package.json` (the
 pnpm add react react-dom
 pnpm add -D vite @vitejs/plugin-react typescript \
   @types/react @types/react-dom @types/node \
-  tailwindcss postcss autoprefixer \
+  tailwindcss @tailwindcss/postcss postcss \
   eslint typescript-eslint @eslint/js globals \
   eslint-plugin-react-hooks eslint-plugin-react-refresh \
   vitest
