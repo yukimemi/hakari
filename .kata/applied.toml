@@ -18,7 +18,7 @@ version = "0.3.0"
 
 [[templates]]
 source = "github.com/yukimemi/pj-firebase"
-rev = "6bc26276dd9b0b95cc94edbe37a3379b24834bbe"
+rev = "57e2279843d4ec18c158df04459f3c64e75ba542"
 version = "0.4.0"
 
 [files.".agents/skills/renri/SKILL.md"]
